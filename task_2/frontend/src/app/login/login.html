@@ -1,0 +1,7 @@
+<h2>Login Page</h2>
+
+<input type="email" placeholder="Enter your registered email" [(ngModel)]="user.email"><br><br>
+<input type="password" placeholder="Enter your registered password" [(ngModel)]="user.password"><br><br>
+
+<button (click)="login()">Login</button>
+<a routerLink="/register">New user?</a>

@@ -1,0 +1,8 @@
+<h2>Register</h2>
+
+<input type="text" [(ngModel)]="user.name" placeholder="Enter the Name"><br><br>
+<input type="email" [(ngModel)]="user.email" placeholder="Enter the Mail"><br><br>
+<input type="password" [(ngModel)]="user.password" placeholder="Enter the password"><br><br>
+
+<button (click)="register()">Register</button><br>  
+<a routerLink="/login">already have account?</a>
